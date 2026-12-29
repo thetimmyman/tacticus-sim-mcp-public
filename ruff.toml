@@ -1,0 +1,7 @@
+# Error-only lint rules: Python that cannot run or names that do not exist.
+#   E9  syntax and I/O errors      F7  misplaced statements (return/yield/break)
+#   F63 comparisons that are bugs  F82 undefined names
+# Style rules are left out on purpose. Run `ruff check .`; nothing enforces it,
+# because this repository has no CI.
+[lint]
+select = ["E9", "F63", "F7", "F82"]
